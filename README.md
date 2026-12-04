@@ -1,5 +1,7 @@
 # 露出アシスタント
 
+他の言語の版は `i18n/` にあります：[English](i18n/en/README.md)／[Français](i18n/fr/README.md)／[简体中文](i18n/zh-Hans/README.md)／[繁體中文](i18n/zh-Hant/README.md)／[한국어](i18n/ko/README.md)／[Español](i18n/es/README.md)／[Italiano](i18n/it/README.md)／[Deutsch](i18n/de/README.md)
+
 カメラの設定を自分で決める人のための、スマートフォンの測定道具です。白の基準にしたい場所を、スマートフォンのカメラ映像や手持ちの写真の上でタップすると、自分のカメラに設定する値の目安が出ます。
 
 主役は露出です。絞り・シャッタースピード・ISO感度の3値が、いちばん大きく出ます。色温度と色の補正は、その後ろに、表現の味付けとして出ます。
