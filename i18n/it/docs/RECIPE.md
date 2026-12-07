@@ -1,4 +1,4 @@
-# Assistente all'esposizione — Specifica di implementazione (versione 1.0.1)
+# Assistente all'esposizione — Specifica di implementazione (versione 1.0.2)
 
 Questa è una specifica che descrive, nella loro forma finale, i requisiti che lo strumento chiamato Assistente all'esposizione deve soddisfare. Non è un manuale di procedura su come realizzarlo. Il metodo di implementazione viene deciso dal Muse che lo realizza, con la propria modalità, consultandosi con il proprio utente. Se si desidera una forma diversa dai requisiti, occorre prima consultarsi con l'utente.
 
@@ -277,6 +277,7 @@ Tutti i testi esplicativi sono raccolti qui. La struttura è la seguente.
 - Scheda «Ordine di inserimento»: 1. Adeguare apertura, tempo di scatto e sensibilità ISO (modalità M) / 2. Adeguare la temperatura colore (denominazione del produttore) / 3. Regolare finemente con la correzione (denominazione del produttore) / 4. Scegliere la resa dell'immagine (denominazione del produttore) / 5. Fare uno scatto di prova, controllare il bianco sul display posteriore e, se piace, registrarlo in questo strumento.
 - Testo principale per produttore: come adeguare la temperatura colore / come adeguare la correzione del colore / impostazione della resa dell'immagine / come adeguare l'esposizione / procedura alternativa quando non è possibile la specifica diretta. Il testo principale fa fede ai testi in `docs/help/` e il testo del produttore selezionato viene inserito così com'è (la sezione «Fonti» del testo è una registrazione di verifica e non compare sulla schermata). Quando è Altro / Generico, compare una procedura scritta con terminologia comune a tutti i produttori (esposizione / temperatura colore / con illustrazione dei 2 assi della correzione / resa dell'immagine / procedura alternativa).
 - Alla fine compaiono la sezione di spiegazione dell'EV e la sezione dell'avvertenza onesta (presupposto del bilanciamento automatico del bianco del lato smartphone, il fatto che i valori proposti sono un punto di partenza, il fatto che il giudizio finale spetta agli occhi del proprietario).
+- Infine, appare una sezione intitolata «Se la fotocamera non si avvia». Il suo testo è il seguente. «Se premi “Avvia fotocamera” e la fotocamera non si avvia, controlla nelle Impostazioni del telefono → App → Muse che la fotocamera sia attivata. Una volta che l'accesso è stato negato, la schermata non può chiedertelo di nuovo, quindi va ripristinato nelle impostazioni. Dopo averla attivata, riapri l'app Muse e riprova. Su Android, seleziona “Consenti solo mentre usi l'app” per il permesso fotocamera.»
 - La schermata di riferimento è `docs/reference/help-canon.jpg` (nel caso di Canon).
 
 ## Lingua
