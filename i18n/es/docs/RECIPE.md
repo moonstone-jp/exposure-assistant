@@ -1,4 +1,4 @@
-# Asistente de exposición — Especificación de implementación (versión 1.0.1)
+# Asistente de exposición — Especificación de implementación (versión 1.0.2)
 
 Esto es una especificación que describe, como forma terminada, los requisitos que debe cumplir la herramienta llamada Asistente de exposición. No es un manual de procedimientos para construirla. La forma de implementarla la decide el Muse que la construye, con su propio método, consultando con su persona usuaria. Si se quiere darle una forma distinta a los requisitos, debe hacerse después de consultarlo con la persona usuaria.
 
@@ -277,6 +277,7 @@ Todos los textos explicativos se reúnen aquí. La composición es la siguiente.
 - Tarjeta de «Orden para introducir los ajustes»: 1. Ajustar la apertura, la velocidad de obturación y la sensibilidad ISO (modo M) / 2. Ajustar la temperatura de color (denominación del fabricante) / 3. Ajustar con precisión con la corrección (denominación del fabricante) / 4. Elegir la creación de imagen (denominación del fabricante) / 5. Hacer una foto de prueba, comprobar el blanco en la pantalla LCD trasera y, si gusta, registrarlo en esta herramienta.
 - Texto por fabricante: cómo ajustar la temperatura de color / cómo ajustar la corrección del color / ajuste de creación de imagen / cómo ajustar la exposición / procedimiento alternativo cuando no puede especificarse directamente. El texto correcto es el borrador de `docs/help/`, y el borrador del fabricante seleccionado entra tal cual (la sección «Fuentes» del borrador es un registro de verificación y no aparece en la pantalla). Cuando es Otro / General, aparece un procedimiento redactado con terminología común a los fabricantes (exposición / temperatura de color / con ilustración de los 2 ejes de corrección / creación de imagen / procedimiento alternativo).
 - Al final aparecen la sección de explicación de EV y la sección de advertencia honesta (la premisa del balance de blancos automático del lado del teléfono inteligente, que los valores presentados son un punto de partida y que el juicio final corresponde a los ojos de la persona propietaria).
+- Por último, aparece una sección titulada «Si la cámara no se inicia». Su texto es el siguiente. «Si pulsas “Iniciar cámara” y la cámara no se inicia, comprueba en los Ajustes de tu teléfono → Aplicaciones → Muse que la cámara esté activada. Una vez que el acceso se ha denegado, la pantalla no puede volver a pedírtelo, así que hay que cambiarlo en los ajustes. Después de activarla, vuelve a abrir la aplicación Muse e inténtalo de nuevo. En Android, selecciona “Permitir solo mientras se usa la aplicación” para el permiso de cámara.»
 - La pantalla de referencia es `docs/reference/help-canon.jpg` (en el caso de Canon).
 
 ## Idioma
