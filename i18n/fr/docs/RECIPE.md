@@ -1,4 +1,4 @@
-# Assistant d'exposition — Spécification de mise en œuvre (version 1.0.1)
+# Assistant d'exposition — Spécification de mise en œuvre (version 1.0.2)
 
 Ceci est une spécification qui décrit, sous leur forme achevée, les exigences auxquelles doit satisfaire l'outil nommé Assistant d'exposition. Ce n'est pas un mode d'emploi de fabrication. La méthode de mise en œuvre est décidée par le Muse qui fabrique l'outil, à sa façon, en consultant son utilisateur. Si l'on veut donner une forme différente des exigences, on le fait après avoir consulté l'utilisateur.
 
@@ -277,6 +277,7 @@ Tous les textes explicatifs sont rassemblés ici. La composition est la suivante
 - Carte « Ordre de saisie » : 1. Régler l'ouverture, la vitesse d'obturation et la sensibilité ISO (mode M) / 2. Régler la température de couleur (appellation du fabricant) / 3. Ajuster finement avec la correction (appellation du fabricant) / 4. Choisir la création d'image (appellation du fabricant) / 5. Faire une photo d'essai, vérifier le blanc sur l'écran arrière, et, si cela plaît, l'enregistrer dans cet outil.
 - Texte par fabricant : comment régler la température de couleur / comment régler la correction colorée / réglage de la création d'image / comment régler l'exposition / procédure de substitution lorsque le réglage direct n'est pas possible. Le texte de référence est celui des textes de `docs/help/`, et le texte du fabricant sélectionné y entre tel quel (la section « Sources » des textes est un enregistrement de vérification et ne s'affiche pas sur l'écran). En mode Autre / générique, une procédure rédigée avec la terminologie commune à tous les fabricants s'affiche (exposition / température de couleur / schéma des 2 axes de correction / création d'image / procédure de substitution).
 - La section d'explication de l'EV et la section de la remarque en toute honnêteté (préalable de la balance des blancs automatique côté smartphone, fait que les valeurs proposées sont un point de départ, fait que le jugement final revient aux yeux du propriétaire) s'affichent à la fin.
+- Enfin, une section intitulée « Si l'appareil photo ne démarre pas » s'affiche. Son texte est le suivant. « Si vous appuyez sur “Démarrer l'appareil” et que l'appareil photo ne démarre pas, vérifiez dans les Réglages de votre téléphone → Applications → Muse que l'appareil photo est bien activé. Une fois l'accès refusé, l'écran ne peut plus vous le redemander : il faut le rétablir dans les réglages. Après l'avoir activé, rouvrez l'application Muse et réessayez. Sous Android, choisissez « Autoriser uniquement pendant l'utilisation de l'application » pour l'autorisation d'appareil photo. »
 - L'écran de référence est `docs/reference/help-canon.jpg` (dans le cas de Canon).
 
 ## Langues
