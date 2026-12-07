@@ -1,4 +1,4 @@
-# Exposure Assistant — Implementation Specification (Version 1.0.1)
+# Exposure Assistant — Implementation Specification (Version 1.0.2)
 
 This is a specification that describes, as a finished form, the requirements that the tool called Exposure Assistant must satisfy. It is not a step-by-step manual for how to build it. How to implement it is for the Muse doing the building to decide in its own way, in consultation with its user. If you want a form that differs from the requirements, consult the user first.
 
@@ -277,6 +277,7 @@ All explanatory text is gathered here. Its structure is as follows.
 - The "Order to Enter" card: 1. Match aperture, shutter speed, and ISO sensitivity (M mode) / 2. Match color temperature (the manufacturer's name for it) / 3. Fine-tune with correction (the manufacturer's name for it) / 4. Select image creation (the manufacturer's name for it) / 5. Take a test shot, check the white on the rear LCD, and, if you like it, record it in this tool.
 - Manufacturer-specific body text: How to match color temperature / how to match color correction / image creation settings / how to match exposure / the alternative procedure when direct specification is not possible. The body text has the manuscripts in `docs/help/` as the correct source, and the manuscript of the selected manufacturer goes in as-is (the "Sources" section of a manuscript is a record of verification and does not appear on the screen). When it is Other / General-Purpose, a procedure written in terms common to all manufacturers (exposure / color temperature / with an illustration of the 2 axes of correction / image creation / alternative procedure) appears.
 - The section explaining EV and the section of honest notes (the premise of automatic white balance on the smartphone side, that suggested values are a starting point, and that the final judgment is the owner's eyes) appear at the end.
+- Finally, a section titled “If the camera won't start” appears. Its text is as follows. “If you press ‘Start camera’ and the camera does not start, check in your phone's Settings → Apps → Muse that Camera is turned on. Once camera access has been set to not allowed, the screen cannot ask you again, so it has to be changed back in the settings. After turning it on, reopen the Muse app and try again. On Android, select ‘Allow only while using the app’ for the camera permission.”
 - The reference screen is `docs/reference/help-canon.jpg` (in the case of Canon).
 
 ## Language
